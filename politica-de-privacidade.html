@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Política de Privacidade do aplicativo Ore em 1 Minuto, usado apenas para publicar os vídeos de oração do perfil @oreem1minuto2 no TikTok."
+    />
+    <link rel="icon" href="data:," />
+    <title>Política de Privacidade — Ore em 1 Minuto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f7f8fa;
+        --surface: #ffffff;
+        --surface-soft: #eef2f7;
+        --ink: #16202e;
+        --ink-soft: #43536a;
+        --ink-faint: #6b7a90;
+        --line: #d9e0ea;
+        --accent: #b45309;
+        --accent-ink: #92400e;
+        --accent-soft: #fdf3e3;
+        --link: #1d4ed8;
+        --radius: 14px;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0c1220;
+          --surface: #131c2e;
+          --surface-soft: #18243a;
+          --ink: #e8edf5;
+          --ink-soft: #b3bfd2;
+          --ink-faint: #8494ad;
+          --line: #26334c;
+          --accent: #f0a04b;
+          --accent-ink: #f5b978;
+          --accent-soft: #2a2013;
+          --link: #7aa7f8;
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.65;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+
+      .wrap {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 40px 22px 64px;
+      }
+
+      /* ---------- Cabeçalho ---------- */
+      .app-line {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        font-size: 14.5px;
+        font-weight: 600;
+        color: var(--ink-soft);
+      }
+      .app-line .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--accent);
+        flex: none;
+      }
+      .app-line a {
+        color: var(--link);
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        min-height: 36px;
+      }
+      .app-line a:hover { text-decoration: underline; }
+
+      h1 {
+        font-family: "Newsreader", Georgia, "Times New Roman", serif;
+        font-size: clamp(34px, 6vw, 46px);
+        font-weight: 600;
+        line-height: 1.12;
+        letter-spacing: -0.01em;
+        margin: 14px 0 10px;
+      }
+      .updated {
+        margin: 0;
+        font-size: 14.5px;
+        color: var(--ink-faint);
+      }
+      .lede {
+        margin: 26px 0 0;
+        font-size: 18px;
+        color: var(--ink-soft);
+      }
+
+      /* ---------- Resumo ---------- */
+      .summary {
+        margin-top: 30px;
+        background: var(--accent-soft);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 20px 22px 8px;
+      }
+      .summary h2 {
+        margin: 0 0 10px;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        color: var(--accent-ink);
+      }
+      .summary ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .summary li {
+        position: relative;
+        padding: 0 0 12px 26px;
+        color: var(--ink);
+      }
+      .summary li::before {
+        content: "";
+        position: absolute;
+        left: 2px;
+        top: 0.52em;
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--accent);
+      }
+
+      /* ---------- Seções ---------- */
+      section {
+        margin-top: 40px;
+        padding-top: 28px;
+        border-top: 1px solid var(--line);
+      }
+      section h2 {
+        display: flex;
+        align-items: baseline;
+        gap: 12px;
+        margin: 0 0 12px;
+        font-family: "Newsreader", Georgia, serif;
+        font-size: 25px;
+        font-weight: 600;
+        line-height: 1.25;
+      }
+      section h2 .num {
+        font-family: "Public Sans", sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--accent);
+        flex: none;
+      }
+      section p { margin: 0 0 14px; color: var(--ink-soft); }
+      section p:last-child { margin-bottom: 0; }
+      section strong { color: var(--ink); font-weight: 600; }
+      section a { color: var(--link); }
+
+      /* ---------- Contato ---------- */
+      .contact {
+        margin-top: 44px;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 24px 22px;
+      }
+      .contact h2 {
+        margin: 0 0 8px;
+        font-family: "Newsreader", Georgia, serif;
+        font-size: 25px;
+        font-weight: 600;
+      }
+      .contact p { margin: 0 0 16px; color: var(--ink-soft); }
+      .contact-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 44px;
+        padding: 10px 18px;
+        border-radius: 999px;
+        background: var(--ink);
+        color: var(--bg);
+        font-weight: 600;
+        font-size: 15.5px;
+        text-decoration: none;
+      }
+      .contact-link:hover { opacity: 0.88; }
+      .contact-link:focus-visible,
+      .app-line a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
+      footer {
+        margin-top: 48px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        font-size: 14px;
+        color: var(--ink-faint);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 14px;
+        justify-content: space-between;
+      }
+
+      @media (max-width: 520px) {
+        .wrap { padding: 28px 18px 52px; }
+        body { font-size: 16.5px; }
+        .lede { font-size: 17px; }
+        section h2 { font-size: 22px; }
+        .contact-link { width: 100%; justify-content: center; }
+      }
+
+      @media print {
+        body { background: #fff; color: #000; }
+        .contact-link { border: 1px solid #000; color: #000; background: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header>
+        <p class="app-line">
+          <span class="dot" aria-hidden="true"></span>
+          <span>Ore em 1 Minuto</span>
+          <span aria-hidden="true">·</span>
+          <a href="https://www.tiktok.com/@oreem1minuto2" target="_blank" rel="noopener">@oreem1minuto2 no TikTok</a>
+        </p>
+        <h1>Política de Privacidade</h1>
+        <p class="updated">Última atualização: 15 de dezembro de 2026</p>
+        <p class="lede">
+          Esta Política de Privacidade descreve como o aplicativo <strong>Ore em 1 Minuto</strong>
+          trata informações. O aplicativo tem uma finalidade única e restrita: publicar, através da
+          API oficial de postagem de conteúdo do TikTok, os próprios vídeos de oração de 1 minuto
+          do perfil <strong>@oreem1minuto2</strong>, pertencente ao dono do aplicativo.
+        </p>
+      </header>
+
+      <div class="summary">
+        <h2>Em resumo</h2>
+        <ul>
+          <li>O aplicativo <strong>não coleta, não armazena, não vende e não compartilha</strong> dados pessoais de terceiros.</li>
+          <li>Os únicos dados envolvidos são as <strong>credenciais de acesso à conta TikTok do próprio dono do aplicativo</strong>, usadas somente para autenticar a publicação dos vídeos.</li>
+          <li><strong>Nenhum dado é compartilhado com terceiros.</strong></li>
+        </ul>
+      </div>
+
+      <section>
+        <h2><span class="num">1</span> Finalidade do aplicativo</h2>
+        <p>
+          O Ore em 1 Minuto é um aplicativo de uso pessoal e exclusivo do seu dono. Ele serve
+          apenas para publicar os vídeos de oração de 1 minuto produzidos pelo próprio dono no
+          perfil <strong>@oreem1minuto2</strong> no TikTok, utilizando a API oficial de postagem
+          de conteúdo (Content Posting API) do TikTok.
+        </p>
+        <p>
+          O aplicativo não é oferecido ao público, não possui outros usuários e não presta
+          serviços a terceiros.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">2</span> Dados de terceiros</h2>
+        <p>
+          O aplicativo <strong>não coleta, não armazena, não vende e não compartilha dados
+          pessoais de terceiros</strong>. Ele não acessa nem processa informações de seguidores,
+          espectadores, comentaristas ou de qualquer outra pessoa além do próprio dono da conta.
+        </p>
+        <p>
+          Não há cadastro de usuários, formulários, rastreamento, publicidade ou análise de
+          comportamento de terceiros associada ao aplicativo.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">3</span> Dados envolvidos</h2>
+        <p>
+          Os únicos dados envolvidos no funcionamento do aplicativo são as
+          <strong>credenciais de acesso à conta TikTok do próprio dono do aplicativo</strong>
+          (a autorização concedida por ele no processo de autenticação do TikTok), referentes ao
+          perfil @oreem1minuto2.
+        </p>
+        <p>
+          Essas credenciais são usadas <strong>somente para autenticar a publicação dos
+          vídeos</strong> do próprio dono, ou seja, para confirmar ao TikTok que a postagem foi
+          autorizada pelo titular da conta.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">4</span> Como os dados são usados</h2>
+        <p>
+          As credenciais de acesso são utilizadas exclusivamente para a finalidade descrita
+          acima: autenticar e realizar a publicação dos vídeos de oração do dono do aplicativo
+          no perfil @oreem1minuto2.
+        </p>
+        <p>
+          Elas não são usadas para publicidade, criação de perfis, envio de mensagens, nem para
+          qualquer outra finalidade.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">5</span> Compartilhamento com terceiros</h2>
+        <p>
+          <strong>Nenhum dado é compartilhado com terceiros.</strong> O aplicativo não vende,
+          aluga, cede ou divulga dados a empresas, anunciantes, parceiros ou qualquer outra
+          pessoa ou organização.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">6</span> Controle do dono da conta</h2>
+        <p>
+          Como o aplicativo não coleta dados de terceiros, não existe base de dados pessoais de
+          outras pessoas associada a ele. O dono da conta pode revogar, a qualquer momento, a
+          autorização concedida ao aplicativo nas configurações da sua conta TikTok, encerrando
+          assim o acesso do aplicativo à conta.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num">7</span> Alterações nesta política</h2>
+        <p>
+          Se esta Política de Privacidade for alterada, a versão atualizada será publicada nesta
+          mesma página, com a data de atualização indicada no início do texto.
+        </p>
+      </section>
+
+      <div class="contact">
+        <h2>Contato</h2>
+        <p>
+          Para qualquer dúvida sobre esta Política de Privacidade ou sobre o aplicativo
+          Ore em 1 Minuto, o contato é pelo perfil <strong>@oreem1minuto2</strong> no TikTok.
+        </p>
+        <a class="contact-link" href="https://www.tiktok.com/@oreem1minuto2" target="_blank" rel="noopener">
+          Falar pelo @oreem1minuto2 no TikTok
+        </a>
+      </div>
+
+      <footer>
+        <span>Ore em 1 Minuto — @oreem1minuto2</span>
+        <span>Política de Privacidade · 15 de dezembro de 2026</span>
+      </footer>
+    </main>
+  </body>
+</html>

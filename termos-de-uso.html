@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Termos de Uso do aplicativo Ore em 1 Minuto, usado pelo seu dono para publicar os vídeos de oração do perfil @oreem1minuto2 no TikTok." />
+    <link rel="icon" href="data:," />
+    <title>Termos de Uso — Ore em 1 Minuto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f7f5f2;
+        --surface: #ffffff;
+        --ink: #23202b;
+        --muted: #5d5869;
+        --line: #e3ded6;
+        --accent: #b45309;
+        --accent-soft: #fdf1e0;
+        --night: #1e1b2e;
+        --link: #9a3412;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #14121c;
+          --surface: #1e1b2e;
+          --ink: #f2efe9;
+          --muted: #b3adc0;
+          --line: #332e47;
+          --accent: #f0a24a;
+          --accent-soft: #2b2135;
+          --night: #0f0d18;
+          --link: #f5b26b;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 1.0625rem;
+        line-height: 1.65;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      a { color: var(--link); text-underline-offset: 3px; }
+      a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+      /* ---------- Cabeçalho ---------- */
+      .masthead {
+        background: var(--night);
+        color: #f5f1e8;
+        padding: 3.25rem 1.25rem 2.75rem;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .masthead .sun {
+        display: block;
+        margin: 0 auto 1.25rem;
+      }
+      .masthead .app-name {
+        margin: 0 0 0.5rem;
+        font-size: 0.95rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #f0a24a;
+      }
+      .masthead h1 {
+        margin: 0;
+        font-family: "Lora", Georgia, serif;
+        font-weight: 600;
+        font-size: clamp(2.1rem, 6vw, 3rem);
+        line-height: 1.15;
+      }
+      .masthead .updated {
+        margin: 1rem 0 0;
+        color: #c9c2d6;
+        font-size: 0.98rem;
+      }
+      .masthead .updated time { font-weight: 600; color: #f5f1e8; }
+
+      /* ---------- Conteúdo ---------- */
+      .wrap {
+        max-width: 46rem;
+        margin: 0 auto;
+        padding: 2.25rem 1.25rem 3.5rem;
+      }
+      .intro {
+        font-size: 1.14rem;
+        line-height: 1.7;
+        margin: 0 0 1.75rem;
+      }
+      .summary {
+        background: var(--accent-soft);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 1.25rem 1.4rem 1.1rem;
+        margin: 0 0 2.25rem;
+      }
+      .summary h2 {
+        margin: 0 0 0.6rem;
+        font-family: "Lora", Georgia, serif;
+        font-size: 1.2rem;
+        font-weight: 600;
+      }
+      .summary ul {
+        margin: 0;
+        padding-left: 1.2rem;
+      }
+      .summary li { margin: 0.35rem 0; }
+      .summary li::marker { color: var(--accent); }
+
+      nav.toc {
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        padding: 0.9rem 0;
+        margin: 0 0 2.5rem;
+      }
+      nav.toc p {
+        margin: 0 0 0.4rem;
+        font-weight: 700;
+        font-size: 0.92rem;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      nav.toc ol {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 0.5rem;
+      }
+      nav.toc a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2.25rem;
+        padding: 0.2rem 0.65rem;
+        border-radius: 999px;
+        text-decoration: none;
+        font-size: 0.98rem;
+        font-weight: 600;
+      }
+      nav.toc a:hover { background: var(--accent-soft); }
+
+      section { margin: 0 0 2.4rem; scroll-margin-top: 1.5rem; }
+      section h2 {
+        font-family: "Lora", Georgia, serif;
+        font-weight: 600;
+        font-size: 1.45rem;
+        line-height: 1.3;
+        margin: 0 0 0.7rem;
+        display: flex;
+        align-items: baseline;
+        gap: 0.7rem;
+      }
+      section h2 .num {
+        flex: none;
+        font-family: "Source Sans 3", system-ui, sans-serif;
+        font-size: 0.95rem;
+        font-weight: 700;
+        color: var(--accent);
+        border: 1.5px solid var(--accent);
+        border-radius: 999px;
+        width: 1.9rem;
+        height: 1.9rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transform: translateY(0.3rem);
+      }
+      section p { margin: 0 0 0.9rem; }
+      section p:last-child { margin-bottom: 0; }
+      section ul { margin: 0 0 0.9rem; padding-left: 1.25rem; }
+      section li { margin: 0.35rem 0; }
+      section li::marker { color: var(--accent); }
+      strong { font-weight: 700; }
+
+      .contact-card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 1.3rem 1.4rem;
+        margin-top: 1rem;
+      }
+      .contact-card p { margin: 0 0 0.5rem; }
+      .contact-card .handle {
+        display: inline-flex;
+        align-items: center;
+        min-height: 2.75rem;
+        padding: 0.35rem 1.1rem;
+        margin-top: 0.4rem;
+        background: var(--night);
+        color: #f5f1e8;
+        border-radius: 999px;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      .contact-card .handle:hover { background: var(--accent); color: #fff; }
+      @media (prefers-color-scheme: dark) {
+        .contact-card .handle { background: #f0a24a; color: #1e1b2e; }
+        .contact-card .handle:hover { background: #f5b26b; color: #1e1b2e; }
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        padding-top: 1.4rem;
+        color: var(--muted);
+        font-size: 0.96rem;
+      }
+      footer p { margin: 0 0 0.4rem; }
+
+      @media (max-width: 34rem) {
+        .masthead { padding: 2.5rem 1.1rem 2.1rem; }
+        .wrap { padding: 1.75rem 1.1rem 3rem; }
+        section h2 { font-size: 1.3rem; }
+      }
+      @media print {
+        .masthead { background: #fff; color: #000; padding: 1rem 0; }
+        .masthead .app-name, .masthead .updated, .masthead .updated time { color: #000; }
+        nav.toc, .masthead .sun { display: none; }
+        body { background: #fff; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="masthead">
+      <svg class="sun" width="72" height="40" viewBox="0 0 72 40" aria-hidden="true" focusable="false">
+        <path d="M14 38a22 22 0 0 1 44 0Z" fill="#f0a24a"/>
+        <g stroke="#f0a24a" stroke-width="2.5" stroke-linecap="round">
+          <line x1="36" y1="2" x2="36" y2="8"/>
+          <line x1="12" y1="10" x2="16" y2="15"/>
+          <line x1="60" y1="10" x2="56" y2="15"/>
+        </g>
+        <line x1="2" y1="38" x2="70" y2="38" stroke="#8f87a8" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <p class="app-name">Aplicativo Ore em 1 Minuto</p>
+      <h1>Termos de Uso</h1>
+      <p class="updated">Última atualização: <time datetime="2026-12-15">15 de dezembro de 2026</time></p>
+    </header>
+
+    <main class="wrap">
+      <p class="intro">
+        Estes Termos de Uso descrevem como funciona o aplicativo <strong>Ore em 1 Minuto</strong> e as
+        condições para a sua utilização. O aplicativo tem uma única finalidade: publicar, por meio da
+        API oficial de postagem de conteúdo do TikTok (Content Posting API), os vídeos de oração de
+        1 minuto do perfil <a href="https://www.tiktok.com/@oreem1minuto2">@oreem1minuto2</a>.
+      </p>
+
+      <div class="summary">
+        <h2>Em resumo</h2>
+        <ul>
+          <li>O aplicativo é usado <strong>somente pelo seu dono</strong>, para publicar os vídeos do próprio canal.</li>
+          <li>Ele <strong>não coleta, não vende e não compartilha</strong> dados de terceiros.</li>
+          <li>O conteúdo publicado são orações curtas com referência bíblica, <strong>sem promessas de cura ou de milagre</strong>.</li>
+          <li>Quem usa o aplicativo é o <strong>responsável pelo conteúdo</strong> que publica por meio dele.</li>
+        </ul>
+      </div>
+
+      <nav class="toc" aria-label="Índice">
+        <p>Nesta página</p>
+        <ol>
+          <li><a href="#o-que-e">1. O que é o aplicativo</a></li>
+          <li><a href="#uso">2. Uso exclusivo pelo dono</a></li>
+          <li><a href="#conteudo">3. Conteúdo publicado</a></li>
+          <li><a href="#dados">4. Dados e privacidade</a></li>
+          <li><a href="#responsabilidade">5. Responsabilidade</a></li>
+          <li><a href="#tiktok">6. Relação com o TikTok</a></li>
+          <li><a href="#alteracoes">7. Alterações destes termos</a></li>
+          <li><a href="#contato">8. Contato</a></li>
+        </ol>
+      </nav>
+
+      <section id="o-que-e">
+        <h2><span class="num">1</span> O que é o aplicativo</h2>
+        <p>
+          O <strong>Ore em 1 Minuto</strong> é um aplicativo de uso pessoal, criado para automatizar a
+          publicação dos vídeos do canal de orações de mesmo nome no TikTok, no perfil
+          <a href="https://www.tiktok.com/@oreem1minuto2">@oreem1minuto2</a>.
+        </p>
+        <p>
+          Por meio da API oficial de postagem de conteúdo do TikTok, o aplicativo envia ao perfil os
+          vídeos de oração produzidos pelo dono do canal — orações curtas, de cerca de um minuto,
+          pensadas para o início e para o fim do dia.
+        </p>
+      </section>
+
+      <section id="uso">
+        <h2><span class="num">2</span> Uso exclusivo pelo dono</h2>
+        <p>
+          O aplicativo é usado <strong>somente pelo seu dono</strong> e exclusivamente para publicar os
+          vídeos do próprio canal. Ele não é oferecido ao público, não possui cadastro aberto e não
+          permite que terceiros publiquem conteúdo por meio dele.
+        </p>
+        <p>É proibido utilizar o aplicativo para:</p>
+        <ul>
+          <li>publicar conteúdo em contas de terceiros ou em nome de outras pessoas;</li>
+          <li>enviar spam, conteúdo enganoso ou qualquer material que viole as regras do TikTok;</li>
+          <li>tentar acessar contas, dados ou sistemas sem autorização.</li>
+        </ul>
+      </section>
+
+      <section id="conteudo">
+        <h2><span class="num">3</span> Conteúdo publicado</h2>
+        <p>
+          O conteúdo publicado por meio do aplicativo consiste em <strong>orações curtas acompanhadas
+          de referência bíblica</strong>, de caráter devocional e reflexivo.
+        </p>
+        <p>
+          As orações <strong>não fazem promessas de cura, de milagre ou de qualquer resultado</strong>,
+          não substituem orientação médica, psicológica ou profissional de qualquer natureza e não
+          pedem doações em troca de bênçãos. São mensagens de fé e conforto, oferecidas a quem
+          quiser assistir.
+        </p>
+      </section>
+
+      <section id="dados">
+        <h2><span class="num">4</span> Dados e privacidade</h2>
+        <p>
+          O aplicativo <strong>não coleta, não vende e não compartilha dados de terceiros</strong>.
+          Ele não tem usuários externos, não mantém cadastro de visitantes e não acessa informações
+          de quem assiste aos vídeos.
+        </p>
+        <p>
+          As únicas informações envolvidas no funcionamento do aplicativo são as credenciais de
+          acesso da conta do próprio dono do canal, utilizadas apenas para autorizar a publicação dos
+          vídeos no perfil <a href="https://www.tiktok.com/@oreem1minuto2">@oreem1minuto2</a> por meio
+          da API oficial do TikTok.
+        </p>
+      </section>
+
+      <section id="responsabilidade">
+        <h2><span class="num">5</span> Responsabilidade pelo conteúdo</h2>
+        <p>
+          O <strong>usuário do aplicativo — o dono do canal — é o responsável pelo conteúdo publicado</strong>
+          por meio dele, incluindo os textos das orações, as referências bíblicas citadas, as imagens,
+          os áudios e as legendas de cada vídeo.
+        </p>
+        <p>
+          Cabe ao dono do canal garantir que o conteúdo respeita a legislação aplicável, os direitos
+          de terceiros e as diretrizes da comunidade e os termos de serviço do TikTok. O aplicativo é
+          apenas a ferramenta de publicação; ele não cria, não seleciona e não altera o conteúdo dos
+          vídeos.
+        </p>
+      </section>
+
+      <section id="tiktok">
+        <h2><span class="num">6</span> Relação com o TikTok</h2>
+        <p>
+          O Ore em 1 Minuto é um aplicativo independente, sem vínculo societário com o TikTok. O uso
+          da API oficial de postagem de conteúdo está sujeito aos termos de serviço, às políticas para
+          desenvolvedores e às diretrizes da comunidade do TikTok, que prevalecem em caso de conflito
+          com estes termos.
+        </p>
+        <p>
+          A disponibilidade do aplicativo depende da plataforma do TikTok e pode ser interrompida ou
+          alterada a qualquer momento, sem aviso prévio, por decisão do TikTok ou do dono do canal.
+        </p>
+      </section>
+
+      <section id="alteracoes">
+        <h2><span class="num">7</span> Alterações destes termos</h2>
+        <p>
+          Estes Termos de Uso podem ser atualizados sempre que o funcionamento do aplicativo mudar.
+          A versão vigente é a publicada nesta página, com a data de última atualização indicada no
+          topo. O uso continuado do aplicativo após uma atualização significa a aceitação da nova
+          versão dos termos.
+        </p>
+      </section>
+
+      <section id="contato">
+        <h2><span class="num">8</span> Contato</h2>
+        <p>
+          Dúvidas sobre estes termos ou sobre o aplicativo podem ser enviadas pelo próprio perfil do
+          canal no TikTok:
+        </p>
+        <div class="contact-card">
+          <p><strong>Ore em 1 Minuto</strong> — orações diárias de 1 minuto, de manhã e à noite.</p>
+          <a class="handle" href="https://www.tiktok.com/@oreem1minuto2">@oreem1minuto2 no TikTok</a>
+        </div>
+      </section>
+
+      <footer>
+        <p>Termos de Uso do aplicativo Ore em 1 Minuto.</p>
+        <p>Última atualização: 15 de dezembro de 2026.</p>
+      </footer>
+    </main>
+  </body>
+</html>
